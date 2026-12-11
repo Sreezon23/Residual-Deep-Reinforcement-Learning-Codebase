@@ -1,0 +1,2 @@
+Algorithm,Seed,Stage,Difficulty,Total_Timesteps,APF_Enabled,Train_Hours,Checkpoint
+HATRPO,42,12,expert,700000,True,1.28478621409999,D:\Thesis\Elsevier Submission\models\fresh_marl_checkpoints\hatrpo_cold_700k_seed42.pt

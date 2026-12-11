@@ -1,0 +1,2 @@
+Algorithm,Seed,Stage,Drones,Obstacles,World_Size,Difficulty,Timesteps_This_Stage,Cumulative_Timesteps,Time_Hours,Avg_Training_Reward,Max_Training_Reward,Std_Training_Reward,Num_Training_Episodes,APF_Enabled,Curriculum,Checkpoint,Avg_Critic_Loss
+sac_apf,105,12,6,40,52.5,expert,700000,700000,0.9513236835267809,394.36373441,594.13808,287.53153197227783,100,True,no_curriculum,./results/sac_apf_seed105\models\sac_apf_stage_12_seed105_20261116_030547.zip,0.1962510557472706

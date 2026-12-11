@@ -1,0 +1,2 @@
+Algorithm,Seed,Stage,Drones,Obstacles,World_Size,Difficulty,Timesteps_This_Stage,Cumulative_Timesteps,Time_Hours,Avg_Training_Reward,Max_Training_Reward,Std_Training_Reward,Num_Training_Episodes,APF_Enabled,Curriculum,Checkpoint,Avg_Critic_Loss
+sac_apf,102,12,6,40,52.5,expert,700000,700000,0.96236260857847,565.22401743,628.162339,95.58373935492567,100,True,no_curriculum,D:\Thesis\Elsevier Submission\New Experiment Code FIles\results\sac_tuned_apf_seed102\models\sac_apf_stage_12_seed102_20261205_100639.zip,0.00912184352753684

@@ -1,0 +1,3 @@
+Algorithm,Checkpoint,Mean_Reward,Std_Reward,Quorum_Success_Rate,CF_Quorum_Success_Rate,Collision_Rate,Drone_Drone_Collision_Rate,Obstacle_Collision_Rate,Timeout_Rate,Mean_Drones_At_Fire,Mean_Steps,Train_Hours
+MADDPG,D:\Thesis\Elsevier Submission\models\fresh_marl_checkpoints\maddpg_stage12_coldstart_seed42.pt,354.6096600618112,311.70505383702346,0.836,0.72,0.28,0.176,0.104,0.0,3.778,19.27,3.29
+QMIX,D:\Thesis\Elsevier Submission\models\fresh_marl_checkpoints\qmix_stage12_coldstart_seed42.pt,387.3966420599464,294.37320424181576,0.853,0.766,0.234,0.139,0.095,0.0,3.807,20.18,5.72

@@ -1,0 +1,68 @@
+# Python & virtual environments
+**/venv/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Large model checkpoints, replay buffers, and archives
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.pkl
+*.pt
+*.pth
+*.onnx
+*.bin
+*.dll
+*.lib
+*.npz
+
+# Legacy, raw checkpoints, and scratch directories
+Legacy Files/
+archive_old_experiments/
+archive_unused_files/
+Code Files and previous results/
+Complete_Final_Results/
+Final Results/
+MARL results/
+MARL_Baselines_Per_Episode_Results/
+HATPRO_QMIX_Results/
+Ablations/
+ablation_results/
+formation_term_ablation/
+reward_component_ablation/
+Linux_3080ti_Package/
+Prism_Package/
+Autonomous_Multi-Agent_Fire_Suppression_flattened/
+/Thesis Paper/
+/models/
+/logs/
+/results/
+/scratch/
+
+# Unrelated / working notes / temp files
+*.docx
+*.pdf
+*.log
+reviewer_status_extracted.txt
+reviewer_tracker_dump.txt
+scratch_test_model.py
+fire_drift_stress_significance.py
+fire_drift_stress_significance_results.csv
+generate_final_figures.py
+New Experiment Code FIles/archive/
+New Experiment Code FIles/compute_paired_statistical_tests.py
+New Experiment Code FIles/evaluate_checkpoint.py
+New Experiment Code FIles/evaluate_sensor_robustness.py
+New Experiment Code FIles/run_1000seed_eval.py
+New Experiment Code FIles/run_21pair_tests.py
+New Experiment Code FIles/run_all_remaining_experiments.py
+New Experiment Code FIles/run_apf_sweep_and_stress_tests.py
+New Experiment Code FIles/run_eval_sac_no_apf_1000seeds.py
+New Experiment Code FIles/run_eval_sb3_baselines_1000seeds.py
+New Experiment Code FIles/run_phase1_gate.py
+New Experiment Code FIles/train_and_eval_marl_pipeline.py
+New Experiment Code FIles/train_marl_baselines.py
+*.md
+!README.md

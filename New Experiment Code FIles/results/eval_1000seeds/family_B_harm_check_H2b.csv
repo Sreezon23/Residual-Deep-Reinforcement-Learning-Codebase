@@ -1,0 +1,7 @@
+Seed,SAC_Blackout_Timeout_Rate,Tuned_APF_Blackout_Timeout_Rate,Timeout_Diff_Percentage_Points,Discordant_SAC_Timeout_Only_b,Discordant_APF_Timeout_Only_c,McNemar_OneSided_p,Exceeds_1pct_Harm_Limit
+101,0.837,0.0,83.7,837.0,0.0,1.091173045203054e-252,True
+102,0.899,0.0,89.9,899.0,0.0,2.3661043723335494e-271,True
+103,0.166,0.0,16.6,166.0,0.0,1.0691058840368783e-50,True
+104,0.679,0.0,67.9,679.0,0.0,3.986877980439027e-205,True
+105,0.191,0.0,19.1,191.0,0.0,3.1861838222649046e-58,True
+5-Seed Mean,0.5544,0.0,55.44,,,0.024522582317456507,True

@@ -1,0 +1,7 @@
+Algorithm,Training_Seed,Checkpoint,Mean_Reward,Std_Reward,Quorum_Success_Rate,CF_Quorum_Success_Rate,Collision_Rate,Drone_Drone_Collision_Rate,Obstacle_Collision_Rate,Timeout_Rate,Mean_Drones_At_Fire,Mean_Steps,Eval_Seconds,Train_Hours
+QMIX,43,D:\Thesis\Elsevier Submission\models\fresh_marl_checkpoints\qmix_stage12_coldstart_seed43.pt,364.5473965991328,307.0434499558273,0.833,0.734,0.266,0.159,0.107,0.0,3.745,19.832,87.7,5.52
+QMIX,44,D:\Thesis\Elsevier Submission\models\fresh_marl_checkpoints\qmix_stage12_coldstart_seed44.pt,397.9104344253435,289.2942551203434,0.859,0.781,0.219,0.11,0.109,0.0,3.791,20.008,104.3,5.56
+MATD3,43,D:\Thesis\Elsevier Submission\models\fresh_marl_checkpoints\matd3_stage12_coldstart_seed43.pt,375.8170704771046,300.823723600402,0.848,0.75,0.25,0.152,0.098,0.0,3.784,19.736,86.9,3.49
+MATD3,44,D:\Thesis\Elsevier Submission\models\fresh_marl_checkpoints\matd3_stage12_coldstart_seed44.pt,326.5039370651428,323.34505878764514,0.797,0.677,0.323,0.216,0.107,0.0,3.643,20.896,91.0,3.95
+IPPO,43,D:\Thesis\Elsevier Submission\models\fresh_marl_checkpoints\ippo_stage12_coldstart_seed43.zip,341.49144913488,317.4181093921011,0.823,0.702,0.298,0.189,0.109,0.0,3.742,18.876,103.2,1.5
+IPPO,44,D:\Thesis\Elsevier Submission\models\fresh_marl_checkpoints\ippo_stage12_coldstart_seed44.zip,354.628121592921,312.03294915469365,0.82,0.721,0.279,0.164,0.115,0.0,3.716,18.904,122.3,1.46

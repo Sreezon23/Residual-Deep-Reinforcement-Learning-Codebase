@@ -1,0 +1,64 @@
+{
+  "k_att_star": 0.5,
+  "k_rep_star": 2.0,
+  "on_grid_edge_after_cap": false,
+  "tuning_summary_500seeds": {
+    "k_att": 0.5,
+    "k_rep": 2.0,
+    "Episodes": 500.0,
+    "CF_Quorum_Rate": 1.0,
+    "Quorum_Rate": 1.0,
+    "Total_Collision_Rate": 0.0,
+    "Drone_Drone_Collision_Rate": 0.0,
+    "Obstacle_Collision_Rate": 0.0,
+    "Timeout_Rate": 0.0,
+    "Mean_Steps": 39.242,
+    "Std_Steps": 2.7998418220422585,
+    "Mean_Arc_Length_m": 22.788475809415804,
+    "Mean_Min_Clearance_m": 1.5122819004058838,
+    "Mean_Min_Dist_Final5_m": 1.9580859131813049,
+    "Mean_Reward": 578.7301465625279
+  },
+  "heldout_eval_1000seeds": {
+    "k_att": 0.5,
+    "k_rep": 2.0,
+    "Episodes": 1000,
+    "CF_Quorum_Rate": 0.999,
+    "Quorum_Rate": 0.999,
+    "Total_Collision_Rate": 0.001,
+    "Drone_Drone_Collision_Rate": 0.001,
+    "Obstacle_Collision_Rate": 0.0,
+    "Timeout_Rate": 0.0,
+    "Mean_Steps": 39.304,
+    "Std_Steps": 2.8027556867196686,
+    "Mean_Arc_Length_m": 22.817655264978296,
+    "Mean_Min_Clearance_m": 1.511329595565796,
+    "Mean_Min_Dist_Final5_m": 1.9544797357320784,
+    "Mean_Reward": 578.8189129874839
+  },
+  "expansion_log": [
+    {
+      "iteration": 1,
+      "k_att_grid": [
+        0.2,
+        0.35,
+        0.5,
+        0.7
+      ],
+      "k_rep_grid": [
+        1.5,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "best_k_att": 0.5,
+      "best_k_rep": 2.0,
+      "best_cf_quorum": 1.0,
+      "best_mean_steps": 39.242,
+      "best_clearance_m": 1.5122819004058838,
+      "on_edge": false,
+      "expanded": false,
+      "expansion_notes": "Interior optimum confirmed"
+    }
+  ]
+}
